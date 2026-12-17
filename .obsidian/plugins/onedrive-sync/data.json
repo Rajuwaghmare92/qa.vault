@@ -21,7 +21,7 @@
   "additionalSyncFolders": [],
   "excludedSyncFolders": [],
   "syncState": {
-    "lastSyncTime": 1797489514531,
+    "lastSyncTime": 1797489708685,
     "fileStates": [
       [
         "DDS Agro Poulty/DDS AGRO.md",
@@ -574,6 +574,18 @@
           "oneDriveId": "90AEA7834AD30E07!sd41854ba279e4aeea0270bce44cd717d",
           "localContentHash": "9fbf04ed"
         }
+      ],
+      [
+        "README.md",
+        {
+          "path": "README.md",
+          "localMtime": 1797489532365,
+          "remoteHash": "0Y6guKBbqSPGpjXRPEeXGkhF0IY=",
+          "size": 42,
+          "remoteModifiedTime": 1797489540000,
+          "oneDriveId": "90AEA7834AD30E07!s2bfef23d7770438c81c08f998e30f735",
+          "localContentHash": "f83570ff"
+        }
       ]
     ],
     "folderStates": [
@@ -686,9 +698,9 @@
         ".obsidian/plugins/omni-gitdrive-sync"
       ]
     ],
-    "deltaLink": "https://graph.microsoft.com/v1.0/me/drive/special/approot/delta?token=NDslMjM0OyUyMzE7MTtmZmFhMjM1Mi0yNzFkLTQyZTctODhhMC00ZGMxN2ViNTIwYmU7NjM5MzMwODYzMTU5NDAwMDAwOzY5NTYyMjIyODslMjM7JTIzM3o5aG1BU3BMOXRBVnhrdHhEM1hTT3AzaXR4U3ZFbU02QVVrd0JTNEVSayUyNTNEOyUyMzA7JTIz",
+    "deltaLink": "https://graph.microsoft.com/v1.0/me/drive/special/approot/delta?token=NDslMjM0OyUyMzE7MTtmZmFhMjM1Mi0yNzFkLTQyZTctODhhMC00ZGMxN2ViNTIwYmU7NjM5MzMwODY1MTE0ODMwMDAwOzY5NTYyNTQ0NzslMjM7JTIzM3o5aG1BU3BMOXRBVnhrdHhEM1hTT3AzaXR4U3ZFbU02QVVrd0JTNEVSayUyNTNEOyUyMzA7JTIz",
     "deltaLinkScoped": true,
-    "obsidianDeltaLink": "https://graph.microsoft.com/v1.0/me/drive/special/approot:/.obsidian:/delta?token=NDslMjM0OyUyMzE7MTtmZmFhMjM1Mi0yNzFkLTQyZTctODhhMC00ZGMxN2ViNTIwYmU7NjM5MzMwODYzMTYwNzMwMDAwOzY5NTYyMjIyOTslMjM7JTIzM3o5aG1BU3BMOXRBVnhrdHhEM1hTT3AzaXR4U3ZFbU02QVVrd0JTNEVSayUyNTNEOyUyMzA7JTIz",
+    "obsidianDeltaLink": "https://graph.microsoft.com/v1.0/me/drive/special/approot:/.obsidian:/delta?token=NDslMjM0OyUyMzE7MTtmZmFhMjM1Mi0yNzFkLTQyZTctODhhMC00ZGMxN2ViNTIwYmU7NjM5MzMwODY1MTEwMzMwMDAwOzY5NTYyNTQ0NjslMjM7JTIzM3o5aG1BU3BMOXRBVnhrdHhEM1hTT3AzaXR4U3ZFbU02QVVrd0JTNEVSayUyNTNEOyUyMzA7JTIz",
     "deviceSyncScope": {
       "includeHiddenFolders": [],
       "excludeFolders": [],
