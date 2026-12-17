@@ -1,0 +1,712 @@
+{
+  "accountType": "personal",
+  "useCustomClientId": false,
+  "connectedUser": {
+    "id": "90aea7834ad30e07",
+    "displayName": "Raju Waghmare",
+    "mail": "rajuwaghmare92@gmail.com",
+    "userPrincipalName": "rajuwaghmare92@gmail.com"
+  },
+  "accessMode": "app-folder",
+  "syncInterval": 5,
+  "syncOnFileChange": true,
+  "fileChangeSyncDelay": 3,
+  "conflictResolution": "last-write-wins",
+  "startupSyncDelay": 10,
+  "syncAppSettings": true,
+  "syncPluginManifests": true,
+  "syncPluginData": true,
+  "syncCssSnippets": true,
+  "syncBookmarks": true,
+  "additionalSyncFolders": [],
+  "excludedSyncFolders": [],
+  "syncState": {
+    "lastSyncTime": 1797489514531,
+    "fileStates": [
+      [
+        "DDS Agro Poulty/DDS AGRO.md",
+        {
+          "path": "DDS Agro Poulty/DDS AGRO.md",
+          "localMtime": 1797427887706,
+          "remoteHash": "/69hZXfhFKDloyD+5cT8h7mtwa4=",
+          "size": 1003,
+          "remoteModifiedTime": 1797395306000,
+          "oneDriveId": "90AEA7834AD30E07!sab4e9583888e432cabae2ed962af4b67",
+          "localContentHash": "14df945a"
+        }
+      ],
+      [
+        "DDS Agro Poulty/DDS AGRO PAYMENTS.md",
+        {
+          "path": "DDS Agro Poulty/DDS AGRO PAYMENTS.md",
+          "localMtime": 1797427887953,
+          "remoteHash": "2a8cYc+jloQPpM06Tyd726+NySE=",
+          "size": 6308,
+          "remoteModifiedTime": 1797393550000,
+          "oneDriveId": "90AEA7834AD30E07!sc3c795986e3645ff90d3de7a273f1d07",
+          "localContentHash": "9f1ff4e1"
+        }
+      ],
+      [
+        "qa.raju vault/APP DEVELOPMENT/APP DEVELOPMENT.md",
+        {
+          "path": "qa.raju vault/APP DEVELOPMENT/APP DEVELOPMENT.md",
+          "localMtime": 1797428100900,
+          "remoteHash": "W0YSFWudkanaTCYhTuy/mavvL7c=",
+          "size": 371,
+          "remoteModifiedTime": 1797428102000,
+          "oneDriveId": "90AEA7834AD30E07!s7e96c79dcb4b40cfb1186d9b7092661a",
+          "localContentHash": "7f74d874"
+        }
+      ],
+      [
+        "qa.raju vault/APP DEVELOPMENT/TEMPLATES FOR NEW APP/NEW_APP_architecture_blueprint.md",
+        {
+          "path": "qa.raju vault/APP DEVELOPMENT/TEMPLATES FOR NEW APP/NEW_APP_architecture_blueprint.md",
+          "localMtime": 1797427509236,
+          "remoteHash": "y9TyGhggz6xzHkygRU1epz/pCwI=",
+          "size": 7580,
+          "remoteModifiedTime": 1797427888000,
+          "oneDriveId": "90AEA7834AD30E07!s1bceeff0018b481a9bb918a1cb951bae",
+          "localContentHash": "b4e1f86c"
+        }
+      ],
+      [
+        "qa.raju vault/APP DEVELOPMENT/Yash Malhar Steel and iron shop/Yash Malhar steel and iron shop, nashik.md",
+        {
+          "path": "qa.raju vault/APP DEVELOPMENT/Yash Malhar Steel and iron shop/Yash Malhar steel and iron shop, nashik.md",
+          "localMtime": 1797437734301,
+          "remoteHash": "77unN+3HnplO+N7bERTxshBv4Rw=",
+          "size": 753,
+          "remoteModifiedTime": 1797437740000,
+          "oneDriveId": "90AEA7834AD30E07!s90a8788d16454713a324787872a5b004",
+          "localContentHash": "a3b7b11c"
+        }
+      ],
+      [
+        "qa.raju vault/APP DEVELOPMENT/TEMPLATES FOR NEW APP/TEMPLATES NAME.md",
+        {
+          "path": "qa.raju vault/APP DEVELOPMENT/TEMPLATES FOR NEW APP/TEMPLATES NAME.md",
+          "localMtime": 1797401042003,
+          "remoteHash": "DK2E9qkM3+VvUvmgsyowdXU/o9o=",
+          "size": 499,
+          "remoteModifiedTime": 1797427889000,
+          "oneDriveId": "90AEA7834AD30E07!scb1b36687ccc42f991d4653631db6c70",
+          "localContentHash": "dc1b3378"
+        }
+      ],
+      [
+        "qa.raju vault/APP DEVELOPMENT/RS Trading Poultry/RS trading (poultry web app).md",
+        {
+          "path": "qa.raju vault/APP DEVELOPMENT/RS Trading Poultry/RS trading (poultry web app).md",
+          "localMtime": 1797417776935,
+          "remoteHash": "USFiY6mcRGWccEtp3ZZQSY2LupA=",
+          "size": 595,
+          "remoteModifiedTime": 1797427890000,
+          "oneDriveId": "90AEA7834AD30E07!s0cbe5895d6ed4a2a849b9dab508a99bd",
+          "localContentHash": "08e42fc9"
+        }
+      ],
+      [
+        "qa.raju vault/APP DEVELOPMENT/Riyansh Ledger/riyansh ledgers (android app).md",
+        {
+          "path": "qa.raju vault/APP DEVELOPMENT/Riyansh Ledger/riyansh ledgers (android app).md",
+          "localMtime": 1797434791708,
+          "remoteHash": "xDD1nlGCw4WK8zJKsp0kKuWpl0Q=",
+          "size": 672,
+          "remoteModifiedTime": 1797434797000,
+          "oneDriveId": "90AEA7834AD30E07!s8431b0cdb8954942ac5a73800a000778",
+          "localContentHash": "a003e6f3"
+        }
+      ],
+      [
+        "qa.raju vault/APP DEVELOPMENT/Ravi Trading Poultry/Ravi trading (poultry android app).md",
+        {
+          "path": "qa.raju vault/APP DEVELOPMENT/Ravi Trading Poultry/Ravi trading (poultry android app).md",
+          "localMtime": 1797410456240,
+          "remoteHash": "DDmlifdt/5ua6BGC7kh4D0iYHDI=",
+          "size": 701,
+          "remoteModifiedTime": 1797427890000,
+          "oneDriveId": "90AEA7834AD30E07!sf3a00c396198435c9ed1cfccc30daffc",
+          "localContentHash": "7c5273e0"
+        }
+      ],
+      [
+        "qa.raju vault/APP DEVELOPMENT/DDS Agro Poulty/DDS AGRO.md",
+        {
+          "path": "qa.raju vault/APP DEVELOPMENT/DDS Agro Poulty/DDS AGRO.md",
+          "localMtime": 1797395299675,
+          "remoteHash": "/69hZXfhFKDloyD+5cT8h7mtwa4=",
+          "size": 1003,
+          "remoteModifiedTime": 1797427891000,
+          "oneDriveId": "90AEA7834AD30E07!s7ef1d8f6ea884bec97115f9b93575f8e",
+          "localContentHash": "14df945a"
+        }
+      ],
+      [
+        "qa.raju vault/APP DEVELOPMENT/Agency Webapp/AGENCY.md",
+        {
+          "path": "qa.raju vault/APP DEVELOPMENT/Agency Webapp/AGENCY.md",
+          "localMtime": 1797395349678,
+          "remoteHash": "4pGK7P3pGSMAl38+Ems+oxj4KyI=",
+          "size": 482,
+          "remoteModifiedTime": 1797427891000,
+          "oneDriveId": "90AEA7834AD30E07!sac5b77a2a1c046e48908470e0f7e6e05",
+          "localContentHash": "ab10e720"
+        }
+      ],
+      [
+        "qa.raju vault/APP DEVELOPMENT/DDS Agro Poulty/DDS AGRO PAYMENTS.md",
+        {
+          "path": "qa.raju vault/APP DEVELOPMENT/DDS Agro Poulty/DDS AGRO PAYMENTS.md",
+          "localMtime": 1797390143637,
+          "remoteHash": "2a8cYc+jloQPpM06Tyd726+NySE=",
+          "size": 6308,
+          "remoteModifiedTime": 1797427891000,
+          "oneDriveId": "90AEA7834AD30E07!s2143def99cfa4cc3a32d0910765674d8",
+          "localContentHash": "9f1ff4e1"
+        }
+      ],
+      [
+        "qa.raju vault/APP DEVELOPMENT/Krushi WebApp/KRUSHI App.md",
+        {
+          "path": "qa.raju vault/APP DEVELOPMENT/Krushi WebApp/KRUSHI App.md",
+          "localMtime": 1797436756708,
+          "remoteHash": "S5yQj4hArfj8mHy3rZvx/MHYezI=",
+          "size": 830,
+          "remoteModifiedTime": 1797436761000,
+          "oneDriveId": "90AEA7834AD30E07!sc459ac643e774d8aae4e63f9d0dc5a6b",
+          "localContentHash": "7f6f9955"
+        }
+      ],
+      [
+        ".obsidian/core-plugins.json",
+        {
+          "path": ".obsidian/core-plugins.json",
+          "localMtime": 1797488206973,
+          "remoteHash": "hLb2JMK9Jyj6e9/z3G2hYlgsKr4=",
+          "size": 666,
+          "remoteModifiedTime": 1797383631000,
+          "oneDriveId": "90AEA7834AD30E07!s5fcc6461856c43519d0f53d9c6726e09",
+          "localContentHash": "d0b01726"
+        }
+      ],
+      [
+        ".obsidian/plugins/obsidian-excalidraw-plugin/data.json",
+        {
+          "path": ".obsidian/plugins/obsidian-excalidraw-plugin/data.json",
+          "localMtime": 1797439257922,
+          "remoteHash": "nVyJw3BQv797eCAdQFJ3XBWNGLg=",
+          "size": 27776,
+          "remoteModifiedTime": 1797387570000,
+          "oneDriveId": "90AEA7834AD30E07!sa808353b269e4b269f851fc7277b69d7",
+          "localContentHash": "e0fc7bdb"
+        }
+      ],
+      [
+        ".obsidian/plugins/obsidian-excalidraw-plugin/main.js",
+        {
+          "path": ".obsidian/plugins/obsidian-excalidraw-plugin/main.js",
+          "localMtime": 1797439253144,
+          "remoteHash": "hISpdzit+QV/qrUrj3FghePpUfw=",
+          "size": 5160972,
+          "remoteModifiedTime": 1797387564000,
+          "oneDriveId": "90AEA7834AD30E07!s5438790b04d14234a647ff34b02f75c6",
+          "localContentHash": "4ca3c22f"
+        }
+      ],
+      [
+        ".obsidian/plugins/obsidian-excalidraw-plugin/manifest.json",
+        {
+          "path": ".obsidian/plugins/obsidian-excalidraw-plugin/manifest.json",
+          "localMtime": 1797439253149,
+          "remoteHash": "uLdDZAiS4PfPasvA3XwF7n0fPmU=",
+          "size": 470,
+          "remoteModifiedTime": 1797387548000,
+          "oneDriveId": "90AEA7834AD30E07!sc17c035b5d13403085c6187046c2d53c",
+          "localContentHash": "51c64c1c"
+        }
+      ],
+      [
+        ".obsidian/plugins/obsidian-excalidraw-plugin/styles.css",
+        {
+          "path": ".obsidian/plugins/obsidian-excalidraw-plugin/styles.css",
+          "localMtime": 1797439253147,
+          "remoteHash": "VvG92CJ8qRkBLWLMA1/hmZ+vnak=",
+          "size": 398318,
+          "remoteModifiedTime": 1797387548000,
+          "oneDriveId": "90AEA7834AD30E07!s135aa61ca595472da0beeffe1f7d878c",
+          "localContentHash": "0f7ebde7"
+        }
+      ],
+      [
+        ".obsidian/plugins/templater-obsidian/main.js",
+        {
+          "path": ".obsidian/plugins/templater-obsidian/main.js",
+          "localMtime": 1797439265154,
+          "remoteHash": "WuESoTOFFvegub4XmR7IBYZkYe0=",
+          "size": 455272,
+          "remoteModifiedTime": 1797387576000,
+          "oneDriveId": "90AEA7834AD30E07!s149f0a4d60384b92bde801213423a584",
+          "localContentHash": "12815c25"
+        }
+      ],
+      [
+        ".obsidian/plugins/templater-obsidian/manifest.json",
+        {
+          "path": ".obsidian/plugins/templater-obsidian/manifest.json",
+          "localMtime": 1797439265158,
+          "remoteHash": "N/oaSO2aVfcCVk0/Gj8f08T0L+s=",
+          "size": 756,
+          "remoteModifiedTime": 1797387575000,
+          "oneDriveId": "90AEA7834AD30E07!s1a705084bcaa420094f15fb42b2d96ee",
+          "localContentHash": "b7de42b9"
+        }
+      ],
+      [
+        ".obsidian/plugins/templater-obsidian/styles.css",
+        {
+          "path": ".obsidian/plugins/templater-obsidian/styles.css",
+          "localMtime": 1797439265156,
+          "remoteHash": "1rLJbIIHGoA3tZGSMNt6O8HfllY=",
+          "size": 4201,
+          "remoteModifiedTime": 1797387575000,
+          "oneDriveId": "90AEA7834AD30E07!s37f692a9faca4ee0a8d1958d08e04e0f",
+          "localContentHash": "1af710f9"
+        }
+      ],
+      [
+        ".obsidian/bookmarks.json",
+        {
+          "path": ".obsidian/bookmarks.json",
+          "localMtime": 1797427658708,
+          "remoteHash": "Fnfng1LU2Bwzue7yawqpw0hfAzo=",
+          "size": 183,
+          "remoteModifiedTime": 1797475774000,
+          "oneDriveId": "90AEA7834AD30E07!s01f0e3d994c34cffb017e100ceabd313",
+          "localContentHash": "69afd70b"
+        }
+      ],
+      [
+        ".obsidian/appearance.json",
+        {
+          "path": ".obsidian/appearance.json",
+          "localMtime": 1797488207417,
+          "remoteHash": "cx6CiukQfuLs+JvrJAgekWiBHeI=",
+          "size": 49,
+          "remoteModifiedTime": 1797475775000,
+          "oneDriveId": "90AEA7834AD30E07!sa47198ab340f494db5cefe8a29b0d965",
+          "localContentHash": "64951836"
+        }
+      ],
+      [
+        ".obsidian/app.json",
+        {
+          "path": ".obsidian/app.json",
+          "localMtime": 1797488207417,
+          "remoteHash": "+l5lGMEuQlhO0b0MlWZNyE8GNpQ=",
+          "size": 27,
+          "remoteModifiedTime": 1797475775000,
+          "oneDriveId": "90AEA7834AD30E07!sd60a362e564a4be1bb4142ae42dad60f",
+          "localContentHash": "31a81a89"
+        }
+      ],
+      [
+        ".obsidian/community-plugins.json",
+        {
+          "path": ".obsidian/community-plugins.json",
+          "localMtime": 1797488794666,
+          "remoteHash": "Zb8IrgE5s/C3YNtUAV/GIhEidkk=",
+          "size": 66,
+          "remoteModifiedTime": 1797488803000,
+          "oneDriveId": "90AEA7834AD30E07!s215f78e818c8453c91bf813cd7c9afb0",
+          "localContentHash": "08b62364"
+        }
+      ],
+      [
+        ".obsidian/plugins/obsidian-icon-folder/manifest.json",
+        {
+          "path": ".obsidian/plugins/obsidian-icon-folder/manifest.json",
+          "localMtime": 1797439345786,
+          "remoteHash": "GpTh0mOUItVlowPk4U+hntYjB8M=",
+          "size": 311,
+          "remoteModifiedTime": 1797475775000,
+          "oneDriveId": "90AEA7834AD30E07!s3a2aa055bf284640834ca1061553c5fc",
+          "localContentHash": "391f74e0"
+        }
+      ],
+      [
+        ".obsidian/plugins/obsidian-icon-folder/styles.css",
+        {
+          "path": ".obsidian/plugins/obsidian-icon-folder/styles.css",
+          "localMtime": 1797439345784,
+          "remoteHash": "Nc8IapAIl2FpL2uas+SzMlljsuw=",
+          "size": 2216,
+          "remoteModifiedTime": 1797475775000,
+          "oneDriveId": "90AEA7834AD30E07!s56a90f1889ea4723951cf36b41cd4fac",
+          "localContentHash": "33d497c5"
+        }
+      ],
+      [
+        ".obsidian/plugins/obsidian-icon-folder/main.js",
+        {
+          "path": ".obsidian/plugins/obsidian-icon-folder/main.js",
+          "localMtime": 1797439345783,
+          "remoteHash": "VgzboHrpoJYqkbKf/uKqyB+Rm5Q=",
+          "size": 414155,
+          "remoteModifiedTime": 1797475775000,
+          "oneDriveId": "90AEA7834AD30E07!s39ef708bf22541cc9727d9ef91425a52",
+          "localContentHash": "66f14dae"
+        }
+      ],
+      [
+        ".obsidian/plugins/obsidian-icon-folder/data.json",
+        {
+          "path": ".obsidian/plugins/obsidian-icon-folder/data.json",
+          "localMtime": 1797472928490,
+          "remoteHash": "OLkxy+Uq8hZXC6NWFc8BFp0jJqI=",
+          "size": 789,
+          "remoteModifiedTime": 1797475776000,
+          "oneDriveId": "90AEA7834AD30E07!s5aedc25b62034b5e87237661fb6fdee2",
+          "localContentHash": "218d185e"
+        }
+      ],
+      [
+        ".obsidian/plugins/obsidian-kanban/manifest.json",
+        {
+          "path": ".obsidian/plugins/obsidian-kanban/manifest.json",
+          "localMtime": 1797439331742,
+          "remoteHash": "Lj90UajdEZr+6RD4LkQBcH258C0=",
+          "size": 348,
+          "remoteModifiedTime": 1797475776000,
+          "oneDriveId": "90AEA7834AD30E07!se3a68c0b3f87449fac5c70bd04a3c641",
+          "localContentHash": "ab1127f2"
+        }
+      ],
+      [
+        ".obsidian/plugins/obsidian-tasks-plugin/manifest.json",
+        {
+          "path": ".obsidian/plugins/obsidian-tasks-plugin/manifest.json",
+          "localMtime": 1797439293592,
+          "remoteHash": "MAqcbaIFwyMAwii6XnnXsFN2QXI=",
+          "size": 518,
+          "remoteModifiedTime": 1797475777000,
+          "oneDriveId": "90AEA7834AD30E07!s18748a170fa944adb707f098954250f8",
+          "localContentHash": "76498a89"
+        }
+      ],
+      [
+        ".obsidian/plugins/obsidian-kanban/styles.css",
+        {
+          "path": ".obsidian/plugins/obsidian-kanban/styles.css",
+          "localMtime": 1797439331739,
+          "remoteHash": "vUj5EDNhJS4yBEg898cCEH0X3q8=",
+          "size": 60802,
+          "remoteModifiedTime": 1797475777000,
+          "oneDriveId": "90AEA7834AD30E07!sf28d89d230144a9a962d1ca006c01c1c",
+          "localContentHash": "90dc4a10"
+        }
+      ],
+      [
+        ".obsidian/plugins/obsidian-kanban/main.js",
+        {
+          "path": ".obsidian/plugins/obsidian-kanban/main.js",
+          "localMtime": 1797439331737,
+          "remoteHash": "9CCwUoe8e5qqxZz2llQUD6rSulY=",
+          "size": 990767,
+          "remoteModifiedTime": 1797475778000,
+          "oneDriveId": "90AEA7834AD30E07!s97e09890d6d44ce4b93413c1ae34613e",
+          "localContentHash": "f6f6a16e"
+        }
+      ],
+      [
+        ".obsidian/plugins/obsidian-tasks-plugin/styles.css",
+        {
+          "path": ".obsidian/plugins/obsidian-tasks-plugin/styles.css",
+          "localMtime": 1797439293590,
+          "remoteHash": "haAAftAS/Mx2fFCDJ9i/g+wEcaM=",
+          "size": 28810,
+          "remoteModifiedTime": 1797475777000,
+          "oneDriveId": "90AEA7834AD30E07!sebc2ec95a408489997df1315896d6714",
+          "localContentHash": "c49fb105"
+        }
+      ],
+      [
+        ".obsidian/plugins/obsidian-tasks-plugin/main.js",
+        {
+          "path": ".obsidian/plugins/obsidian-tasks-plugin/main.js",
+          "localMtime": 1797439293588,
+          "remoteHash": "Yhb51T5PgEr8w2khw6Cr8Borm9M=",
+          "size": 1088381,
+          "remoteModifiedTime": 1797475777000,
+          "oneDriveId": "90AEA7834AD30E07!se34300e5e37a4dcda927a956d13ae867",
+          "localContentHash": "c9fc6925"
+        }
+      ],
+      [
+        ".obsidian/plugins/meld-encrypt/styles.css",
+        {
+          "path": ".obsidian/plugins/meld-encrypt/styles.css",
+          "localMtime": 1797475775805,
+          "remoteHash": "H2N1aODBTaaIkvYAqz59r1aAkmQ=",
+          "size": 3490,
+          "remoteModifiedTime": 1797387627000,
+          "oneDriveId": "90AEA7834AD30E07!s42b37b60bd5f44ddad38d09b12f4cfc0",
+          "localContentHash": "049d2787"
+        }
+      ],
+      [
+        ".obsidian/plugins/meld-encrypt/main.js",
+        {
+          "path": ".obsidian/plugins/meld-encrypt/main.js",
+          "localMtime": 1797475775999,
+          "remoteHash": "M9a7y8XJYFmYx3xNiNEPyuEJlvw=",
+          "size": 88752,
+          "remoteModifiedTime": 1797387627000,
+          "oneDriveId": "90AEA7834AD30E07!s48f0af8385d2442d814e668d4b8c1bb8",
+          "localContentHash": "18411b37"
+        }
+      ],
+      [
+        ".obsidian/plugins/meld-encrypt/manifest.json",
+        {
+          "path": ".obsidian/plugins/meld-encrypt/manifest.json",
+          "localMtime": 1797475776322,
+          "remoteHash": "mp4KP8tJHPk7gg6RW4DrUv+eb7o=",
+          "size": 376,
+          "remoteModifiedTime": 1797475785000,
+          "oneDriveId": "90AEA7834AD30E07!s024cc1ed840c445fa514deab44b64057",
+          "localContentHash": "85f7f4c9"
+        }
+      ],
+      [
+        ".obsidian/plugins/obsidian42-brat/manifest.json",
+        {
+          "path": ".obsidian/plugins/obsidian42-brat/manifest.json",
+          "localMtime": 1797488352068,
+          "remoteHash": "uyYkpu23aA1k1KWEY6NLddTqKo4=",
+          "size": 403,
+          "remoteModifiedTime": 1797488360000,
+          "oneDriveId": "90AEA7834AD30E07!s6e5b3cb8e60c412cb52af76b814d6661",
+          "localContentHash": "145769c6"
+        }
+      ],
+      [
+        ".obsidian/plugins/obsidian42-brat/styles.css",
+        {
+          "path": ".obsidian/plugins/obsidian42-brat/styles.css",
+          "localMtime": 1797488352068,
+          "remoteHash": "yKF+XxRiK4MR7Re17TUWkyysS6w=",
+          "size": 3132,
+          "remoteModifiedTime": 1797488360000,
+          "oneDriveId": "90AEA7834AD30E07!sf998d941490c4c36a26163a5f4e23294",
+          "localContentHash": "f26d02a7"
+        }
+      ],
+      [
+        ".obsidian/plugins/obsidian42-brat/main.js",
+        {
+          "path": ".obsidian/plugins/obsidian42-brat/main.js",
+          "localMtime": 1797488352068,
+          "remoteHash": "IFRI3IHcAbgSYDpPBNM+6J5Vfis=",
+          "size": 138891,
+          "remoteModifiedTime": 1797488360000,
+          "oneDriveId": "90AEA7834AD30E07!s5bffb24a92f84eeaaacdad215185f932",
+          "localContentHash": "cd18efd8"
+        }
+      ],
+      [
+        ".obsidian/plugins/obsidian42-brat/data.json",
+        {
+          "path": ".obsidian/plugins/obsidian42-brat/data.json",
+          "localMtime": 1797488793543,
+          "remoteHash": "bJGMFigfdEa/MEwKDN0WNEo6aN8=",
+          "size": 569,
+          "remoteModifiedTime": 1797488803000,
+          "oneDriveId": "90AEA7834AD30E07!s74dd5fdc288e4ff082bf0d93d9fa4d35",
+          "localContentHash": "8038a437"
+        }
+      ],
+      [
+        ".obsidian/plugins/omni-gitdrive-sync/main.js",
+        {
+          "path": ".obsidian/plugins/omni-gitdrive-sync/main.js",
+          "localMtime": 1797489509405,
+          "remoteHash": "Kx+V5NMrACFfGwKnb3/V6nunrSw=",
+          "size": 70935,
+          "remoteModifiedTime": 1797489517000,
+          "oneDriveId": "90AEA7834AD30E07!s6790c441687f4db8ae5b25e5f2690a2c",
+          "localContentHash": "5e873d38"
+        }
+      ],
+      [
+        ".obsidian/plugins/omni-gitdrive-sync/styles.css",
+        {
+          "path": ".obsidian/plugins/omni-gitdrive-sync/styles.css",
+          "localMtime": 1797489509405,
+          "remoteHash": "JATk74EQEgCX2H+v2tdYAiia6yA=",
+          "size": 169,
+          "remoteModifiedTime": 1797489517000,
+          "oneDriveId": "90AEA7834AD30E07!s9b9349057bdc409fab5dac963ea65365",
+          "localContentHash": "89a0c4d8"
+        }
+      ],
+      [
+        ".obsidian/plugins/omni-gitdrive-sync/manifest.json",
+        {
+          "path": ".obsidian/plugins/omni-gitdrive-sync/manifest.json",
+          "localMtime": 1797489509405,
+          "remoteHash": "dQI07dMEyS2MUxeaHiGEOhAVbMc=",
+          "size": 314,
+          "remoteModifiedTime": 1797489518000,
+          "oneDriveId": "90AEA7834AD30E07!s02d7ac6c291f44c3a3dd74c5fdb7ec39",
+          "localContentHash": "4761c700"
+        }
+      ],
+      [
+        ".obsidian/plugins/omni-gitdrive-sync/data.json",
+        {
+          "path": ".obsidian/plugins/omni-gitdrive-sync/data.json",
+          "localMtime": 1797489289030,
+          "remoteHash": "YYlovxvQilctqLxA172jH5MsHq0=",
+          "size": 915,
+          "remoteModifiedTime": 1797489298000,
+          "oneDriveId": "90AEA7834AD30E07!sd41854ba279e4aeea0270bce44cd717d",
+          "localContentHash": "9fbf04ed"
+        }
+      ]
+    ],
+    "folderStates": [
+      [
+        "90AEA7834AD30E07!s0336569be4d241668a8336ad1d619a1a",
+        ".obsidian"
+      ],
+      [
+        "90AEA7834AD30E07!s55c6cf4888e64a73bdac77b4dedf1b75",
+        ".obsidian/plugins"
+      ],
+      [
+        "90AEA7834AD30E07!s4109babc63ef4e23be1731037fc6fa5a",
+        ".obsidian/plugins/meld-encrypt"
+      ],
+      [
+        "90AEA7834AD30E07!sb47d909c06234ea0be845fbfcaad93ac",
+        ".obsidian/plugins/obsidian-excalidraw-plugin"
+      ],
+      [
+        "90AEA7834AD30E07!s701e18412bcc4e20b2bf64e0093519d1",
+        ".obsidian/plugins/templater-obsidian"
+      ],
+      [
+        "90AEA7834AD30E07!s5866c7cb64b74eb5b4ee49d4628e618d",
+        "DDS Agro Poulty"
+      ],
+      [
+        "90AEA7834AD30E07!sb177732f4a1741e68ed2398789a15d1c",
+        "Krushi WebApp"
+      ],
+      [
+        "90AEA7834AD30E07!s665a4de67539493e99c291e84c74f565",
+        "Ravi Trading Poultry"
+      ],
+      [
+        "90AEA7834AD30E07!s6f3a657aea55478c97c8d5759764ed96",
+        "Riyansh Ledger"
+      ],
+      [
+        "90AEA7834AD30E07!sa9796b7cf83245b88dce330861a3fd7f",
+        "RS Trading Poultry"
+      ],
+      [
+        "90AEA7834AD30E07!s279c806278944052aec98fd1cc690bf7",
+        "qa.raju vault"
+      ],
+      [
+        "90AEA7834AD30E07!s4f189b736d3441cc81eacac2f7c3cd4b",
+        "qa.raju vault/APP DEVELOPMENT"
+      ],
+      [
+        "90AEA7834AD30E07!s64305f7e41d54b95a6b3eee428c63f9e",
+        "qa.raju vault/APP DEVELOPMENT/Agency Webapp"
+      ],
+      [
+        "90AEA7834AD30E07!scd4669a6c44948e19f368eb3ee232e65",
+        "qa.raju vault/APP DEVELOPMENT/DDS Agro Poulty"
+      ],
+      [
+        "90AEA7834AD30E07!s10825b8fe0e04121b46ba03660e0df8d",
+        "qa.raju vault/APP DEVELOPMENT/Krushi WebApp"
+      ],
+      [
+        "90AEA7834AD30E07!sef650ab6e7d549e09074f90dec7faaa2",
+        "qa.raju vault/APP DEVELOPMENT/Ravi Trading Poultry"
+      ],
+      [
+        "90AEA7834AD30E07!s7969c6ffa4d1495794cbab80e14e6847",
+        "qa.raju vault/APP DEVELOPMENT/Riyansh Ledger"
+      ],
+      [
+        "90AEA7834AD30E07!s77d918b8141048ad892600017b31751c",
+        "qa.raju vault/APP DEVELOPMENT/RS Trading Poultry"
+      ],
+      [
+        "90AEA7834AD30E07!sbd48c3c0eae7413eb20bb506b2d69827",
+        "qa.raju vault/APP DEVELOPMENT/TEMPLATES FOR NEW APP"
+      ],
+      [
+        "90AEA7834AD30E07!sd22f0d194a3546c3ad3102b914a0be0f",
+        "qa.raju vault/APP DEVELOPMENT/Yash Malhar Steel and iron shop"
+      ],
+      [
+        "90AEA7834AD30E07!s9df1a7891d2240b99f718f0cde6d8b9f",
+        "qa.raju vault/Untitled"
+      ],
+      [
+        "90AEA7834AD30E07!s9eab839f9aa54e8e9e8228d5084eaab3",
+        "qa.raju vault/raju waghmare passwords"
+      ],
+      [
+        "90AEA7834AD30E07!sab7b1e3955db4aafa0748878d0abb724",
+        ".obsidian/plugins/obsidian-icon-folder"
+      ],
+      [
+        "90AEA7834AD30E07!sbbb471fff2824e6dbb3cee834a554955",
+        ".obsidian/plugins/obsidian-kanban"
+      ],
+      [
+        "90AEA7834AD30E07!s2c54abb064f94487955aace71f5204a2",
+        ".obsidian/plugins/obsidian-tasks-plugin"
+      ],
+      [
+        "90AEA7834AD30E07!s3a359c4a985641098e302cd5bad4b72b",
+        ".obsidian/plugins/obsidian42-brat"
+      ],
+      [
+        "90AEA7834AD30E07!s761bb14dbb634c04919499ede8de6489",
+        ".obsidian/plugins/omni-gitdrive-sync"
+      ]
+    ],
+    "deltaLink": "https://graph.microsoft.com/v1.0/me/drive/special/approot/delta?token=NDslMjM0OyUyMzE7MTtmZmFhMjM1Mi0yNzFkLTQyZTctODhhMC00ZGMxN2ViNTIwYmU7NjM5MzMwODYzMTU5NDAwMDAwOzY5NTYyMjIyODslMjM7JTIzM3o5aG1BU3BMOXRBVnhrdHhEM1hTT3AzaXR4U3ZFbU02QVVrd0JTNEVSayUyNTNEOyUyMzA7JTIz",
+    "deltaLinkScoped": true,
+    "obsidianDeltaLink": "https://graph.microsoft.com/v1.0/me/drive/special/approot:/.obsidian:/delta?token=NDslMjM0OyUyMzE7MTtmZmFhMjM1Mi0yNzFkLTQyZTctODhhMC00ZGMxN2ViNTIwYmU7NjM5MzMwODYzMTYwNzMwMDAwOzY5NTYyMjIyOTslMjM7JTIzM3o5aG1BU3BMOXRBVnhrdHhEM1hTT3AzaXR4U3ZFbU02QVVrd0JTNEVSayUyNTNEOyUyMzA7JTIz",
+    "deviceSyncScope": {
+      "includeHiddenFolders": [],
+      "excludeFolders": [],
+      "config": {
+        "syncPluginManifests": true,
+        "syncAppSettings": true,
+        "syncCssSnippets": true,
+        "syncBookmarks": true,
+        "syncPluginData": true
+      }
+    }
+  },
+  "conflictQueue": {
+    "entries": []
+  },
+  "appFolderSubpath": "",
+  "appFolderSubpathConfirmed": true,
+  "logLevel": "off",
+  "notificationLevel": "all",
+  "largeDeleteThreshold": 5
+}

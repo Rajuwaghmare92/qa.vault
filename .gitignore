@@ -1,0 +1,13 @@
+# OmniSync safe ignores
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.obsidian/omnisync-backups/
+.obsidian/plugins/omnisync/data.json
+.obsidian/plugins/omnisync/sync-index.json
+.obsidian/plugins/omni-gitdrive-sync/data.json
+.obsidian/plugins/omni-gitdrive-sync/sync-index.json
+.trash/
+.DS_Store
+Thumbs.db
+desktop.ini
